@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Haryana & UP Online Services Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+}
+header{
+    background:#0b5ed7;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+.search-box{
+    margin:15px auto;
+    max-width:400px;
+}
+.search-box input{
+    width:100%;
+    padding:10px;
+    font-size:16px;
+}
+.container{
+    padding:15px;
+}
+.category{
+    background:white;
+    margin-bottom:20px;
+    padding:15px;
+    border-radius:6px;
+}
+.category h2{
+    color:#0b5ed7;
+    border-bottom:1px solid #ddd;
+    padding-bottom:5px;
+}
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:10px;
+}
+.service{
+    background:#eef2ff;
+    padding:10px;
+    border-radius:5px;
+    cursor:pointer;
+}
+.service:hover{
+    background:#dbeafe;
+}
+footer{
+    background:#0b5ed7;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Haryana & UP Online Services Portal</h1>
+<p>100+ Government & CSC Services</p>
+</header>
+
+<div class="search-box">
+<input type="text" id="search" placeholder="Search service..." onkeyup="filterServices()">
+</div>
+
+<div class="container">
+
+<!-- CERTIFICATE -->
+<div class="category">
+<h2>🧾 Certificate Services</h2>
+<div class="services">
+<div class="service">Birth Certificate</div>
+<div class="service">Death Certificate</div>
+<div class="service">Income Certificate</div>
+<div class="service">Caste Certificate</div>
+<div class="service">Domicile Certificate</div>
+<div class="service">Character Certificate</div>
+<div class="service">Minority Certificate</div>
+<div class="service">Marriage Certificate</div>
+<div class="service">Divorce Certificate</div>
+<div class="service">Disability Certificate</div>
+<div class="service">Family Register Copy</div>
+<div class="service">Legal Heir Certificate</div>
+<div class="service">EWS Certificate</div>
+<div class="service">BPL Certificate</div>
+<div class="service">Nativity Certificate</div>
+</div>
+</div>
+
+<!-- AADHAAR -->
+<div class="category">
+<h2>🆔 Aadhaar & ID Services</h2>
+<div class="services">
+<div class="service">Aadhaar Enrollment</div>
+<div class="service">Aadhaar Update</div>
+<div class="service">Aadhaar Mobile Update</div>
+<div class="service">Aadhaar Download</div>
+<div class="service">Aadhaar PVC Card</div>
+<div class="service">PAN Card Apply</div>
+<div class="service">PAN Correction</div>
+<div class="service">e-PAN Download</div>
+<div class="service">Voter ID Apply</div>
+<div class="service">Voter ID Correction</div>
+<div class="service">Voter ID Download</div>
+<div class="service">Ration Card Apply</div>
+<div class="service">Ration Card Correction</div>
+<div class="service">Ration Card Download</div>
+<div class="service">e-Shram Card</div>
+</div>
+</div>
+
+<!-- TRANSPORT -->
+<div class="category">
+<h2>🚗 Transport Services</h2>
+<div class="services">
+<div class="service">Driving License Apply</div>
+<div class="service">DL Renewal</div>
+<div class="service">Learning License</div>
+<div class="service">Vehicle RC</div>
+<div class="service">RC Transfer</div>
+<div class="service">RC Duplicate</div>
+<div class="service">Ownership Change</div>
+<div class="service">Fancy Number</div>
+<div class="service">e-Challan Payment</div>
+<div class="service">Vehicle Tax</div>
+</div>
+</div>
+
+<!-- LAND -->
+<div class="category">
+<h2>🏠 Land & Property</h2>
+<div class="services">
+<div class="service">Bhulekh / Jamabandi</div>
+<div class="service">Khasra Khatauni</div>
+<div class="service">Property Mutation</div>
+<div class="service">IGRS Registration</div>
+<div class="service">Stamp Duty</div>
+<div class="service">Encumbrance Certificate</div>
+<div class="service">Property Valuation</div>
+<div class="service">Plot Registry Status</div>
+</div>
+</div>
+
+<!-- FARMER -->
+<div class="category">
+<h2>👩‍🌾 Farmer Services</h2>
+<div class="services">
+<div class="service">PM Kisan Registration</div>
+<div class="service">PM Kisan Status</div>
+<div class="service">Farmer Registration</div>
+<div class="service">Crop Insurance</div>
+<div class="service">Soil Health Card</div>
+<div class="service">Kisan Credit Card</div>
+<div class="service">Fasal Girdawari</div>
+<div class="service">Animal Husbandry</div>
+</div>
+</div>
+
+<!-- EDUCATION -->
+<div class="category">
+<h2>👩‍🎓 Education Services</h2>
+<div class="services">
+<div class="service">Scholarship Apply</div>
+<div class="service">Scholarship Status</div>
+<div class="service">Bonafide Certificate</div>
+<div class="service">Education Loan</div>
+<div class="service">Admit Card</div>
+<div class="service">Exam Result</div>
+</div>
+</div>
+
+<!-- BUSINESS -->
+<div class="category">
+<h2>💼 Business Services</h2>
+<div class="services">
+<div class="service">Shop Act</div>
+<div class="service">Trade License</div>
+<div class="service">GST Registration</div>
+<div class="service">GST Return</div>
+<div class="service">Udyam Registration</div>
+<div class="service">Labour Registration</div>
+<div class="service">Factory License</div>
+<div class="service">Contractor License</div>
+<div class="service">Nivesh Mitra</div>
+<div class="service">SARAL Haryana</div>
+</div>
+</div>
+
+<!-- HEALTH -->
+<div class="category">
+<h2>🧑‍⚕️ Health Services</h2>
+<div class="services">
+<div class="service">Ayushman Card Apply</div>
+<div class="service">Ayushman Card Download</div>
+<div class="service">Hospital Appointment</div>
+<div class="service">ABHA Health ID</div>
+<div class="service">COVID Certificate</div>
+</div>
+</div>
+
+<!-- OTHER -->
+<div class="category">
+<h2>📱 Other Services</h2>
+<div class="services">
+<div class="service">DigiLocker</div>
+<div class="service">UMANG App</div>
+<div class="service">Cyber Crime Complaint</div>
+<div class="service">CM Helpline</div>
+<div class="service">RTI Online</div>
+<div class="service">Jan Sunwai</div>
+<div class="service">CSC Registration</div>
+</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 Digital CSC Services | Haryana & UP
+</footer>
+
+<script>
+function filterServices(){
+let input=document.getElementById("search").value.toLowerCase();
+let services=document.getElementsByClassName("service");
+for(let i=0;i<services.length;i++){
+    let text=services[i].innerText.toLowerCase();
+    services[i].style.display=text.includes(input)?"block":"none";
+}
+}
+</script>
+
+</body>
+</html>
